@@ -2,9 +2,10 @@ import asyncio
 import requests
 from datetime import datetime
 from aiogram import Bot
+import os
 
 # 🔑 تنظیمات
-BOT_TOKEN = "8199481539:AAEpN2iQSdmcpq_CIEjP1t6iqRXE9I3dt1s"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 CHANNEL_ID = "@home_mika"
 
 bot = Bot(token=BOT_TOKEN)
